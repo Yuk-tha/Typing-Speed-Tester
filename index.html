@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Speed Tester</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app-container">
+
+    <header class="app-header">
+      <span class="tag">TYPING CHALLENGE</span>
+      <h1>Test Your Typing Speed</h1>
+      <p>Measure your speed, accuracy and typing performance.</p>
+    </header>
+
+    <section class="test-card">
+
+      <div class="stats-container">
+        <div class="stat-box">
+          <span>Time Left</span>
+          <h2 id="timer">60</h2>
+        </div>
+
+        <div class="stat-box">
+          <span>WPM</span>
+          <h2 id="wpm">0</h2>
+        </div>
+
+        <div class="stat-box">
+          <span>Accuracy</span>
+          <h2 id="accuracy">100%</h2>
+        </div>
+      </div>
+
+      <div class="text-container">
+        <span class="section-label">TYPE THE TEXT BELOW</span>
+        <p id="sampleText"></p>
+      </div>
+
+      <textarea
+        id="typingInput"
+        placeholder="Start typing here..."
+        disabled
+        spellcheck="false"
+      ></textarea>
+
+      <p id="message">Click Start Test to begin your challenge.</p>
+
+      <div class="button-group">
+        <button id="startButton">Start Test</button>
+        <button id="restartButton" class="secondary-button">Restart</button>
+      </div>
+
+      <div id="resultContainer" class="result-container hidden">
+        <h2>Test Completed!</h2>
+
+        <div class="result-grid">
+          <div>
+            <span>Final WPM</span>
+            <h3 id="finalWpm">0</h3>
+          </div>
+
+          <div>
+            <span>Final Accuracy</span>
+            <h3 id="finalAccuracy">0%</h3>
+          </div>
+
+          <div>
+            <span>Correct Characters</span>
+            <h3 id="correctChars">0</h3>
+          </div>
+
+          <div>
+            <span>Incorrect Characters</span>
+            <h3 id="incorrectChars">0</h3>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <footer>
+      <p>Typing Speed Tester · Built with HTML, CSS & JavaScript</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
